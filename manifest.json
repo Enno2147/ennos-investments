@@ -1,0 +1,10 @@
+{
+  "name": "Ennos Investments",
+  "short_name": "Ennos",
+  "description": "Persönliches Halbleiter & Aktien Dashboard",
+  "start_url": "/ennos-investments/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait"
+}
