@@ -1,0 +1,65 @@
+# Ennos Investments – Watchlist
+
+portfolio:
+  - symbol: MU
+    name: Micron Technology
+    priority: 1
+  - symbol: SMH
+    name: VanEck Semiconductor ETF
+    priority: 1
+  - symbol: SOXX
+    name: iShares Semiconductor ETF
+    priority: 2
+
+semiconductors:
+  - symbol: NVDA
+    name: NVIDIA
+  - symbol: AMD
+    name: AMD
+  - symbol: INTC
+    name: Intel
+  - symbol: TSM
+    name: TSMC
+  - symbol: ASML
+    name: ASML
+  - symbol: AVGO
+    name: Broadcom
+  - symbol: QCOM
+    name: Qualcomm
+  - symbol: ARM
+    name: ARM Holdings
+  - symbol: SMCI
+    name: Super Micro Computer
+
+trending:
+  - symbol: PLTR
+    name: Palantir
+    reason: "KI + Regierungsaufträge, hohes Momentum"
+  - symbol: META
+    name: Meta
+    reason: "KI-Infrastruktur, starke Gewinne"
+  - symbol: GOOGL
+    name: Alphabet
+    reason: "TPU/Cloud-Wachstum, Halbleiter-Nachfrage"
+  - symbol: MSFT
+    name: Microsoft
+    reason: "Azure + Copilot, Chip-Investitionen"
+  - symbol: AMZN
+    name: Amazon
+    reason: "AWS Trainium/Inferentia Chips"
+  - symbol: TSLA
+    name: Tesla
+    reason: "FSD + Robotik, volatile Chancen"
+  - symbol: CRWD
+    name: CrowdStrike
+    reason: "Cybersecurity im Aufwind"
+  - symbol: VRT
+    name: Vertiv
+    reason: "KI-Rechenzentrum-Infrastruktur"
+
+alerts:
+  price_move_pct: 3.0
+  price_move_critical: 5.0
+  rsi_oversold: 30
+  rsi_overbought: 70
+  volume_spike: 1.8
